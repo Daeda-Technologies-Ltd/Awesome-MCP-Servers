@@ -71,6 +71,7 @@ Servers built by Daeda are marked with a 🔶
 | Server | Description | Links |
 |--------|-------------|-------|
 | **Notion** | Official Notion MCP server. Read and write Notion pages, databases, and wikis. Ideal for RevOps teams storing playbooks, deal rooms, or campaign briefs in Notion — agents can reference and update docs directly. | [Docs](https://developers.notion.com/docs/mcp) |
+| **Ultra** | Team MCP server and knowledge base. Connects Claude, Cursor, ChatGPT and other assistants to a team's shared knowledge, skills and work cards, with team permissions and access logs. Remote server (Streamable HTTP, per-user OAuth). | [GitHub](https://github.com/ultramcp/ultra-plugins) · [Website](https://www.ultramcp.com) |
 
 ## Revenue & Payments
 
