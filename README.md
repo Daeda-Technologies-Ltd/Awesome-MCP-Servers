@@ -90,6 +90,7 @@ If you're looking for a longer, more comprehensive list, these are pretty good:
 - [wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-servers) - Large community-maintained list
 - [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) - Another comprehensive collection
 - [appcypher/awesome-mcp-servers](https://github.com/appcypher/awesome-mcp-servers) - Categorised with security notes
+- [ReMynd](https://github.com/move37-com/remynd-mcp) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ---
 
