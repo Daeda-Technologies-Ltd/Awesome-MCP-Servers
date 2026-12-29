@@ -65,6 +65,7 @@ Servers built by Daeda are marked with a 🔶
 | Server | Description | Links |
 |--------|-------------|-------|
 | **PostHog** | Official PostHog MCP server. Query analytics, manage feature flags, track errors, and run SQL insights through natural language. | [GitHub](https://github.com/PostHog/mcp) · [Docs](https://posthog.com/docs/model-context-protocol) |
+| **NeoMundi Measurement** | Measure an AI response and inspect the available signals and provenance inside an MCP client. | [GitHub](https://github.com/neomundi-io/neomundi-measurement-mcp) · [Setup](https://github.com/neomundi-io/neomundi-measurement-mcp/blob/main/docs/PLUGIN.md) |
 
 ## Knowledge & Documentation
 
